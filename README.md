@@ -79,7 +79,11 @@ Exercise 3, question 3.21 and Exercise 4, question 4.1 of [this](https://github.
 *Nov 23, 2026 and Nov 24, 2026*:
 Exercise 5, question 5.1-5.3 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
 
-## Passing rules:
+## Final grade
+
+The final grade is a function of `max(exam score, (exam score + exercise points) / 2)`.
+
+Only students who earn a high total of exercise points are eligible for a distinction (5!).
 
 ## Exam
 
