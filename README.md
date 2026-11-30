@@ -43,6 +43,10 @@ Chapter 3, slides 39-78; Chapter 4, slides 1-18 (ending with "Plan", before "A s
 *Nov 16, 2026*:
 Chapter 4, slides 19-58 (completed); Chapter 5, slides 1-53 (entire chapter).
 
+- **Lecture 8**,
+*Nov 30, 2026*:
+Chapter 6, slides 1-98 (ending with "Computing eth root – easy, or hard?").
+
 
 ## Exercises
 
