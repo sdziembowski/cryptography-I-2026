@@ -47,6 +47,10 @@ Chapter 4, slides 19-58 (completed); Chapter 5, slides 1-53 (entire chapter).
 *Nov 30, 2026*:
 Chapter 6, slides 1-98 (ending with "Computing eth root – easy, or hard?").
 
+- **Lecture 9**,
+*Dec 7, 2026*:
+Chapter 6, slides 99-137 (completed); Chapter 7, slides 1-40 (ending with "Why is it interesting?").
+
 
 ## Exercises
 
