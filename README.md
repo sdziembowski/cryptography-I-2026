@@ -93,7 +93,7 @@ Exercise 6, question 6.1-6.3 of [this](https://github.com/sdziembowski/cryptogra
 
 - **Tutorial 10**,
   Dec 07 , 2026 and Dec 00, 2026*:
-Exercise 6, question 7.1-7.3 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
+Exercise 7, question 7.1-7.3 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
 
 ## Final grade
 
