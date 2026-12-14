@@ -51,6 +51,10 @@ Chapter 6, slides 1-98 (ending with "Computing eth root – easy, or hard?").
 *Dec 7, 2026*:
 Chapter 6, slides 99-137 (completed); Chapter 7, slides 1-40 (ending with "Why is it interesting?").
 
+- **Lecture 10**,
+*Dec 14, 2026*:
+Chapter 7, slides 41-111 (ending with "Paillier cryptosystem works over $\mathbb{Z}_{N^2}^{*}$, where $N$ is an RSA modulus").
+
 
 ## Exercises
 
