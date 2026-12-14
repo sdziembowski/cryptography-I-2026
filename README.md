@@ -96,8 +96,12 @@ Exercise 5, question 5.1-5.3 of [this](https://github.com/sdziembowski/cryptogra
 Exercise 6, question 6.1-6.3 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
 
 - **Tutorial 10**,
-  Dec 07 , 2026 and Dec 00, 2026*:
+  Dec 07 , 2026 and Dec 08, 2026*:
 Exercise 7, question 7.1-7.3 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
+
+- **Tutorial 11**,
+  Dec 14 , 2026 and Dec 15, 2026*:
+Exercise 7, question 7.6-7.8 of [this](https://github.com/sdziembowski/cryptography-I-2026/blob/main/Exercises/exercises.pdf)
 
 ## Final grade
 
